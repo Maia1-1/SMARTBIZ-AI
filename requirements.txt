@@ -1,0 +1,21 @@
+
+# Interfaz web
+streamlit
+
+# Manipulación y análisis de datos
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Base de datos
+sqlalchemy
+psycopg[binary]
+
+# Visualización
+plotly
+
+# Configuración y variables de entorno
+python-dotenv

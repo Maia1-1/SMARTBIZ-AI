@@ -1,0 +1,35 @@
+
+# Entorno virtual
+.venv/
+venv/
+
+# Variables privadas
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Configuración local
+.vscode/
+.streamlit/secrets.toml
+
+# Archivos temporales
+*.log
+.DS_Store
+# Entorno virtual
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Variables y credenciales privadas
+.env
+.env.*
+!.env.example
+
+# Modelos y archivos temporales
+*.log
+.DS_Store
